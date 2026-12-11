@@ -4,7 +4,42 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4946a448-1544-4d35-8c8e-4195aa54f4cf" name="Changes" comment="" />
+    <list default="true" id="4946a448-1544-4d35-8c8e-4195aa54f4cf" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/ConfigReader/ConfigReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/ConfigReader/DataBaseReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/ConfigReader/ExcelReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/ConfigReader/FilloReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/ConfigReader/JsonReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Pages/LoginPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/PlaywrightFactory/BrowserContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/PlaywrightFactory/CreatePlaywright.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/PlaywrightFactory/PlaywrightManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/SeleniumGrid/selenium-server-4.54.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/SeleniumGrid/selenium.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/CommanMethods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/GlobalVariables.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/MyService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/MyTestListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/MyTestResults.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/RetryAnalyzer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/TestContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/web/Utilities/WaitUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/config.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/log4j.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/web/stepDefinations/Hooks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/web/stepDefinations/LoginSteps.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/web/testRunner/TestRunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/extent.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/features/Login.feature" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/logger-config.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/spark-config.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/testData/TestData.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,19 +48,100 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1,
-  "fromUser": false
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="5.0976583748373555E-197" />
+      <entry key="MS500" value="5.5140937477048784E-40" />
+      <entry key="S2" value="1.5323872730263367E-10" />
+      <entry key="S5" value="1.1861713073543042E-4" />
+      <entry key="S10" value="0.01089114920645868" />
+      <entry key="S30" value="0.22192921896600468" />
+      <entry key="S60" value="0.49423317455463506" />
+      <entry key="M2" value="0.9843786478148675" />
+      <entry key="M5" value="3.2171108490744076" />
+      <entry key="M10" value="8.832013288355483" />
+      <entry key="M15" value="14.491505458091753" />
+      <entry key="M30" value="25.908082778277247" />
+      <entry key="H1" value="35.679349565156855" />
+      <entry key="H2" value="42.150075150707956" />
+      <entry key="H4" value="45.88460275980017" />
+      <entry key="D1" value="49.285960816359406" />
+      <entry key="W1" value="49.8972820587759" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000003847125" />
+      <entry key="S5" value="1.0001714172597451" />
+      <entry key="S10" value="1.0130926414371888" />
+      <entry key="S30" value="1.235821053287983" />
+      <entry key="S60" value="1.4980245500978313" />
+      <entry key="M2" value="1.896390208668779" />
+      <entry key="M5" value="4.022693638590699" />
+      <entry key="M10" value="8.307374469246387" />
+      <entry key="M15" value="11.591767705593472" />
+      <entry key="M30" value="16.96795465682806" />
+      <entry key="H1" value="20.88874941860942" />
+      <entry key="H2" value="23.273410659634372" />
+      <entry key="H4" value="24.590814301036158" />
+      <entry key="D1" value="25.758474678229188" />
+      <entry key="W1" value="25.96532936652037" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.870554033970428E-7" />
+      <entry key="MS500" value="0.05671994720732255" />
+      <entry key="S2" value="0.4880158805555387" />
+      <entry key="S5" value="0.7507027077698114" />
+      <entry key="S10" value="0.8838909126355622" />
+      <entry key="S30" value="1.3633982991152975" />
+      <entry key="S60" value="1.9134875751224891" />
+      <entry key="M2" value="2.810612610562709" />
+      <entry key="M5" value="7.157381574585741" />
+      <entry key="M10" value="17.054057510168498" />
+      <entry key="M15" value="26.00503754952337" />
+      <entry key="M30" value="42.819547490211214" />
+      <entry key="H1" value="56.533465508544204" />
+      <entry key="H2" value="65.40420863245537" />
+      <entry key="H4" value="70.46523379017572" />
+      <entry key="D1" value="75.04265749736365" />
+      <entry key="W1" value="75.86235537662037" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MztsApnZi3Yutu9tp0klMNfvUA" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "git-widget-placeholder": "main"
+    "Maven.PlaywrightJava-WebAutomation [clean].executor": "Run",
+    "Maven.PlaywrightJava-WebAutomation [install].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/poolakhajahussain/Documents/PlaywrightJava-Automation/PlaywrightJava-WebAutomation",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/src/test" />
+      <recent name="$PROJECT_DIR$/src/test/java" />
+    </key>
+  </component>
   <component name="RunManager" selected="Maven.PlaywrightJava-WebAutomation [install]">
     <configuration name="PlaywrightJava-WebAutomation [clean]" type="MavenRunConfiguration" factoryName="Maven" temporary="true">
       <MavenSettings>
@@ -97,8 +213,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
